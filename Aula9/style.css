@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Dosis", sans-serif;
+}
+
+body{
+    background-color: black;
+    font-size: 20px;
+}
+
+/* Cabeçalho (header) */
+
+.topo{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.conteiner-topo{
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    width: 900px;
+    height: 150px;
+}
+
+.conteiner-topo>div{
+    padding: 10px;
+}
+
+.conteiner-topo>div p{
+    text-align: center;
+}
+
+.conteiner-topo>div input{
+    height: 30px;
+    width: 200px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+/* Conteúdo Principal (main) */
+
+.conteiner-conteudo-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.sessao-conteudo-principal{
+    width: 900px;
+    height: 600px;
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: 0.5fr 1.5fr 1fr;
+    padding: 50px 0px;
+}
+
+.conteiner-modificadores{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-left: 30px;
+}
+
+.conteiner-modificadores>div p{
+    text-align: center;
+    font-weight: bold;
+}
+
+.conteiner-modificadores>div input{
+    border-radius: 5px;
+    height: 30px;
+    padding-left: 10px;
+}
