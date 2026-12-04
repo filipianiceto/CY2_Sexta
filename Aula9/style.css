@@ -8,7 +8,7 @@
 }
 
 body{
-    background-color: black;
+    background-color: whitesmoke;
     font-size: 20px;
 }
 
@@ -46,6 +46,7 @@ body{
 }
 
 /* Conteúdo Principal (main) */
+/* Atributos */
 
 .conteiner-conteudo-principal{
     display: flex;
@@ -68,6 +69,7 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    align-items: center;
     padding-left: 30px;
 }
 
@@ -80,4 +82,118 @@ body{
     border-radius: 5px;
     height: 30px;
     padding-left: 10px;
+}
+
+/* Vida, Defesa, Velocidade*/
+
+.conteiner-vdv-img{
+    display:flex;
+    flex-direction: column;
+}
+
+.conteiner-vdv{
+    width: 100%;
+    height: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+.conteiner-vdv>div p{
+    text-align: center;
+    font-size: 25px;
+}
+
+.conteiner-vdv>div input{
+    border-radius: 5px;
+    height: 30px;
+    width: 95%;
+    padding: 5px;
+}
+
+/* Imagem */
+
+.conteiner-img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.conteiner-img img{
+    width: 80%;
+    height: 100%;
+    padding-left: 50px;
+}
+
+/* Biografia */
+
+.conteiner-biografia{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.conteiner-biografia h2{
+    padding-bottom: 15px;
+}
+
+.conteiner-biografia textarea{
+    border-radius: 10px;
+    resize: none;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+/* Conteúdo Secundário */
+.sessao-conteudo-secundario{
+    margin-top: 20px;
+    width: 900px;
+    height: 300px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    background-color: whitesmoke;
+}
+
+.sessao-conteudo-secundario>div>h2{
+    padding-bottom: 15px;
+}
+
+.sessao-conteudo-secundario>div>textarea{
+    width: 80%;
+    border-radius: 10px;
+    resize: none;
+}
+
+.conteiner-equipamento{
+    width: 100%;
+    text-align: center;
+}
+
+.conteiner-caracteristicas{
+    width: 100%;
+    text-align: center;
+}
+
+/* Footer (rodapé) */
+
+footer{
+    width: 100vw;
+    height: 30px;
+    display:flex;
+    justify-content: center;
+}
+
+.conteiner-rodape{
+    width: 900px;
+    background-color: #d4d4d4;
+    text-align: center;
+}
+
+.conteiner-rodape p{
+    font-style: italic;
 }
